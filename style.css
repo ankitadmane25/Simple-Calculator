@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0c2461 0%, #722f37 100%);
+    color: #fff;
+}
+
+.calculator {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 24px;
+    width: 340px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 24px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100px;
+    word-wrap: break-word;
+    word-break: break-all;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.previous-operand {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1rem;
+    min-height: 1.2rem;
+}
+
+.current-operand {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 500;
+    padding: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1), 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.2), 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn.operator {
+    background: rgba(12, 36, 97, 0.4);
+    color: #82ccdd;
+    border-color: rgba(12, 36, 97, 0.5);
+}
+
+.btn.operator:hover {
+    background: rgba(12, 36, 97, 0.6);
+}
+
+.btn.clear, .btn.delete {
+    background: rgba(183, 21, 64, 0.3);
+    color: #f8a5c2;
+    border-color: rgba(183, 21, 64, 0.4);
+}
+
+.btn.clear:hover, .btn.delete:hover {
+    background: rgba(183, 21, 64, 0.5);
+}
+
+.btn.equals {
+    background: linear-gradient(135deg, #b71540 0%, #722f37 100%);
+    color: #fff;
+    border: none;
+    box-shadow: 0 4px 15px rgba(114, 47, 55, 0.4);
+}
+
+.btn.equals:hover {
+    background: linear-gradient(135deg, #cc1c4b 0%, #8b3a44 100%);
+    box-shadow: 0 6px 20px rgba(114, 47, 55, 0.5);
+    color: #fff;
+}
+
+.btn.zero {
+    grid-column: span 2;
+    justify-content: flex-start;
+    padding-left: 28px;
+}
